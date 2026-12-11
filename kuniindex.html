@@ -1,0 +1,564 @@
+    
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GIZPUOK | Manipulação</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0b0b0b;
+    color: #e8e8e8;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+header {
+    background: #151515;
+    padding: 25px 15px;
+    text-align: center;
+    border-bottom: 2px solid #8b1e1e;
+}
+
+header h1 {
+    color: #bd3030;
+    letter-spacing: 5px;
+    font-size: 30px;
+}
+
+header p {
+    color: #aaa;
+    font-size: 13px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background: #111;
+    padding: 12px;
+    gap: 15px;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+nav a:hover {
+    color: #e34b4b;
+}
+
+.hero {
+    padding: 65px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #190909, #080808);
+}
+
+.hero h2 {
+    font-size: 30px;
+    color: #d94343;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #bbb;
+    max-width: 650px;
+    margin: auto;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 30px 18px;
+}
+
+h2.section-title {
+    color: #e04a4a;
+    margin-bottom: 20px;
+    border-left: 4px solid #a52525;
+    padding-left: 12px;
+}
+
+.card {
+    background: #171717;
+    border: 1px solid #292929;
+    padding: 20px;
+    border-radius: 9px;
+    margin-bottom: 16px;
+}
+
+.card h3 {
+    color: #e45b5b;
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: #c2c2c2;
+}
+
+.tag {
+    display: inline-block;
+    background: #3b1717;
+    color: #ffaaaa;
+    padding: 3px 9px;
+    border-radius: 4px;
+    font-size: 11px;
+    margin-bottom: 10px;
+}
+
+.quote {
+    border-left: 3px solid #bd3030;
+    padding: 15px;
+    color: #ccc;
+    background: #171717;
+    font-style: italic;
+}
+
+button {
+    background: #a52626;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+button:hover {
+    background: #d13a3a;
+}
+
+.quiz-option {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: #242424;
+    margin: 8px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #151515;
+    color: #888;
+    font-size: 12px;
+}
+
+section {
+    scroll-margin-top: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>GIZPUOK</h1>
+    <p>CONHECIMENTO • PSICOLOGIA • FILOSOFIA</p>
+</header>
+
+<nav>
+    <a href="#inicio">Início</a>
+    <a href="#conceito">Conceito</a>
+    <a href="#tipos">Tipos</a>
+    <a href="#tecnicas">Estratégias</a>
+    <a href="#sociedade">Sociedade</a>
+    <a href="#defesa">Proteção</a>
+    <a href="#quiz">Quiz</a>
+</nav>
+
+<section class="hero" id="inicio">
+    <h2>O que existe por trás da influência?</h2>
+    <p>
+        Um estudo sobre manipulação humana, influência,
+        comportamento, poder e controle.
+        Compreender como as pessoas podem ser influenciadas
+        é também aprender a pensar por conta própria.
+    </p>
+</section>
+
+<section class="container" id="conceito">
+    <h2 class="section-title">01. O que é manipulação?</h2>
+
+    <div class="card">
+        <p>
+        Manipulação é a tentativa de influenciar pensamentos,
+        emoções ou comportamentos de alguém de maneira
+        enganosa ou desonesta, geralmente favorecendo
+        os interesses de quem manipula.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Influência x Manipulação</h3>
+        <p>
+        Influenciar é apresentar ideias e argumentos,
+        respeitando a liberdade de escolha.
+        Manipular é distorcer informações ou explorar
+        emoções para direcionar uma decisão.
+        </p>
+    </div>
+</section>
+
+<section class="container" id="tipos">
+    <h2 class="section-title">02. Tipos de manipulação</h2>
+
+    <div class="card">
+        <span class="tag">PSICOLÓGICA</span>
+        <h3>Manipulação psicológica</h3>
+        <p>
+        Ocorre quando alguém utiliza emoções, inseguranças
+        ou percepções para influenciar outra pessoa.
+        </p>
+    </div>
+
+    <div class="card">
+        <span class="tag">SOCIAL</span>
+        <h3>Manipulação social</h3>
+        <p>
+        Utiliza pressão de grupos, padrões sociais e
+        necessidade de aceitação para influenciar indivíduos.
+        </p>
+    </div>
+
+    <div class="card">
+        <span class="tag">POLÍTICA</span>
+        <h3>Manipulação política</h3>
+        <p>
+        Pode envolver propaganda enganosa, desinformação,
+        discursos distorcidos e exploração de conflitos
+        para influenciar a opinião pública.
+        </p>
+    </div>
+
+    <div class="card">
+        <span class="tag">RELIGIOSA</span>
+        <h3>Manipulação religiosa</h3>
+        <p>
+        Acontece quando crenças e autoridades religiosas
+        são utilizadas para impor obediência, explorar
+        o medo ou impedir questionamentos.
+        </p>
+    </div>
+
+    <div class="card">
+        <span class="tag">EMOCIONAL</span>
+        <h3>Manipulação emocional</h3>
+        <p>
+        Explora sentimentos como culpa, medo e obrigação
+        para influenciar decisões e relacionamentos.
+        </p>
+    </div>
+
+    <div class="card">
+        <span class="tag">MIDIÁTICA</span>
+        <h3>Manipulação da informação</h3>
+        <p>
+        Utiliza recortes, omissões, manchetes enganosas
+        e informações fora de contexto para moldar
+        a interpretação dos acontecimentos.
+        </p>
+    </div>
+</section>
+
+<section class="container" id="tecnicas">
+    <h2 class="section-title">03. Estratégias de manipulação</h2>
+
+    <div class="card">
+        <h3>Gaslighting</h3>
+        <p>
+        Tentativa de fazer alguém duvidar da própria
+        memória, percepção ou interpretação da realidade.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Chantagem emocional</h3>
+        <p>
+        Uso de culpa, medo ou obrigação para pressionar
+        alguém a tomar determinada decisão.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Apelo à autoridade</h3>
+        <p>
+        Apresentar uma afirmação como verdadeira apenas
+        porque uma pessoa importante ou influente a defende.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Falsa dicotomia</h3>
+        <p>
+        Apresentar somente duas alternativas como se
+        não existissem outras possibilidades.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Desumanização</h3>
+        <p>
+        Retirar a humanidade de um grupo por meio de
+        discursos que o apresentam como inferior ou perigoso.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Efeito manada</h3>
+        <p>
+        Adotar uma opinião ou comportamento principalmente
+        porque muitas outras pessoas fazem o mesmo.
+        </p>
+    </div>
+</section>
+
+<section class="container" id="sociedade">
+    <h2 class="section-title">04. Manipulação na sociedade</h2>
+
+    <div class="card">
+        <h3>Política e poder</h3>
+        <p>
+        A comunicação política pode influenciar a percepção
+        da população sobre governos, adversários e acontecimentos.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Religião e autoridade</h3>
+        <p>
+        A autoridade espiritual pode ser utilizada tanto
+        para orientar pessoas quanto, em determinados casos,
+        para justificar controle e submissão.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Redes sociais</h3>
+        <p>
+        Algoritmos, conteúdos virais, publicidade e
+        desinformação podem influenciar o que as pessoas
+        veem, consomem e acreditam.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Relacionamentos</h3>
+        <p>
+        A manipulação pode aparecer em amizades, famílias
+        e relacionamentos por meio de controle, culpa
+        e desrespeito aos limites.
+        </p>
+    </div>
+</section>
+
+<section class="container" id="defesa">
+    <h2 class="section-title">05. Como se proteger?</h2>
+
+    <div class="card">
+        <h3>Desenvolva pensamento crítico</h3>
+        <p>
+        Questione informações, procure evidências e
+        considere diferentes interpretações.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Verifique as fontes</h3>
+        <p>
+        Não compartilhe informações sem verificar
+        sua origem e seu contexto.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Reconheça suas emoções</h3>
+        <p>
+        Perceba quando uma mensagem tenta provocar
+        medo, culpa ou indignação para pressionar você.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Respeite seus limites</h3>
+        <p>
+        Você pode discordar, questionar e dizer não.
+        Nenhuma autoridade está acima do questionamento.
+        </p>
+    </div>
+</section>
+
+<section class="container">
+    <h2 class="section-title">06. Pensadores relacionados</h2>
+
+    <div class="card">
+        <h3>Niccolò Machiavelli</h3>
+        <p>Política, poder e comportamento dos governantes.</p>
+    </div>
+
+    <div class="card">
+        <h3>Michel Foucault</h3>
+        <p>Relações entre poder, conhecimento e controle social.</p>
+    </div>
+
+    <div class="card">
+        <h3>Hannah Arendt</h3>
+        <p>Política, propaganda e totalitarismo.</p>
+    </div>
+
+    <div class="card">
+        <h3>Gustave Le Bon</h3>
+        <p>Psicologia das multidões e comportamento coletivo.</p>
+    </div>
+
+    <div class="card">
+        <h3>Robert Cialdini</h3>
+        <p>Influência e princípios da persuasão.</p>
+    </div>
+</section>
+
+<section class="container" id="quiz">
+    <h2 class="section-title">07. Teste seus conhecimentos</h2>
+
+    <div class="card">
+        <h3 id="question">O que caracteriza a manipulação?</h3>
+
+        <div id="options">
+            <button class="quiz-option" onclick="answer(false)">
+                Respeitar todas as escolhas.
+            </button>
+
+            <button class="quiz-option" onclick="answer(true)">
+                Influenciar por meio de engano ou pressão.
+            </button>
+
+            <button class="quiz-option" onclick="answer(false)">
+                Apresentar argumentos transparentes.
+            </button>
+        </div>
+
+        <p id="result"></p>
+        <button onclick="nextQuestion()">Próxima pergunta</button>
+        <p id="score">Pontuação: 0</p>
+    </div>
+</section>
+
+<footer>
+    <h3>GIZPUOK</h3>
+    <p>Conhecimento é uma ferramenta de liberdade.</p>
+    <p>Projeto educativo independente.</p>
+</footer>
+
+<script>
+const questions = [
+    {
+        q: "O que caracteriza a manipulação?",
+        options: [
+            "Respeitar todas as escolhas.",
+            "Influenciar por meio de engano ou pressão.",
+            "Apresentar argumentos transparentes."
+        ],
+        correct: 1
+    },
+    {
+        q: "O que é gaslighting?",
+        options: [
+            "Fazer alguém duvidar da própria percepção.",
+            "Uma forma de debate saudável.",
+            "Uma técnica de memorização."
+        ],
+        correct: 0
+    },
+    {
+        q: "O que é efeito manada?",
+        options: [
+            "Pensar de maneira independente.",
+            "Seguir uma opinião porque muitas pessoas a seguem.",
+            "Verificar diferentes fontes."
+        ],
+        correct: 1
+    },
+    {
+        q: "Como desenvolver pensamento crítico?",
+        options: [
+            "Aceitar tudo sem questionar.",
+            "Ignorar informações diferentes.",
+            "Questionar e buscar evidências."
+        ],
+        correct: 2
+    }
+];
+
+let current = 0;
+let score = 0;
+let answered = false;
+
+function renderQuestion() {
+    const q = questions[current];
+    document.getElementById("question").textContent = q.q;
+    document.getElementById("result").textContent = "";
+    document.getElementById("options").innerHTML = "";
+
+    q.options.forEach((option, index) => {
+        const button = document.createElement("button");
+        button.className = "quiz-option";
+        button.textContent = option;
+        button.onclick = () => answer(index);
+        document.getElementById("options").appendChild(button);
+    });
+
+    answered = false;
+}
+
+function answer(index) {
+    if (answered) return;
+    answered = true;
+
+    if (index === questions[current].correct) {
+        score++;
+        document.getElementById("result").textContent = "Correto! Você compreendeu o conceito.";
+    } else {
+        document.getElementById("result").textContent =
+            "Não foi dessa vez. A resposta correta é: " +
+            questions[current].options[questions[current].correct];
+    }
+
+    document.getElementById("score").textContent =
+        "Pontuação: " + score + " / " + questions.length;
+}
+
+function nextQuestion() {
+    if (!answered) {
+        document.getElementById("result").textContent =
+            "Responda antes de continuar.";
+        return;
+    }
+
+    current++;
+
+    if (current >= questions.length) {
+        document.getElementById("question").textContent =
+            "Você concluiu o teste!";
+        document.getElementById("options").innerHTML = "";
+        document.getElementById("result").textContent =
+            "Resultado: " + score + " de " + questions.length + " acertos.";
+        return;
+    }
+
+    renderQuestion();
+}
+
+renderQuestion();
+</script>
+
+</body>
+</html>
